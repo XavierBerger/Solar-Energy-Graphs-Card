@@ -21,7 +21,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "@mermaid-js/mermaid-cli": "^12.2.0",
     "happy-dom": "^21.0.4",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.0.5"
   }
